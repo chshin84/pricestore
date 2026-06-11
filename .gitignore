@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+build/
+dist/
+
+# Local DB artifacts (never commit data; the shared DB lives at D:\projects\_data)
+*.duckdb
+*.duckdb.wal
+*.parquet
+
+# Secrets — provider API keys
+.env
+.env.*
